@@ -41,9 +41,74 @@ print()
 
 
 #maleável/Testes
-a_t = True
-b_t = False
 
-var_s = not a_t and b_t
 
-print("O resultado é: "+var_s)
+A = False
+B = False
+regra = ((not A) and B) or ((not B) and A)
+print(A, B, regra)
+print()
+
+
+A = False
+B = True
+regra = ((not A) and B) or ((not B) and A)
+print(A, B, regra)
+print()
+
+
+A = True
+B = False
+regra = ((not A) and B) or ((not B) and A)
+print(A, B, regra)
+print()
+
+
+A = True
+B = True
+regra = ((not A) and B) or ((not B) and A)
+print(A, B, regra)
+print()
+
+
+
+
+#Exercício extra de fixação
+
+print()
+print("Exercício de Fixação")
+A = True 
+B = True
+C = True
+D = True
+
+regra_A_C = not((A and (not C)))
+
+
+regra_B_D = (B or D)
+
+regra_D_C = ((not D) and C)
+
+regra_2 = ((regra_A_C or regra_B_D) and regra_D_C)
+print(A, B, C, D, "- O resultado será:", regra_2)
+print()
+
+#Usando for (para) - Estrutura de Repetição
+print("Usando Estrutura de Repetição FOR (para) no exercício de fixação")
+print()
+
+valores = [True, False]
+for A in valores:
+    for B in valores:
+        for C in valores:
+            for D in valores:
+                regra_A_C = not((A and (not C)))
+
+                regra_B_D = (B or D)
+
+                regra_D_C = ((not D) and C)
+                
+                regra_2 = ((regra_A_C or regra_B_D) and regra_D_C)
+                print(A,B,C,D, "- O resultado será:", regra_2)
+
+
